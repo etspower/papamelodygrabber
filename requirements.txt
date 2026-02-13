@@ -1,0 +1,12 @@
+numpy>=1.26.0
+setuptools>=70.0.0
+torch>=2.5.0
+torchaudio>=2.5.0
+demucs
+basic-pitch
+pretty_midi
+mido
+music21
+pygame
+scipy
+pydub
